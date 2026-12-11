@@ -1,7 +1,15 @@
 # 📚 TIScriptBE Portal
 
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/TIScript-Web)](https://github.com/rsvmusabb/TIScript-Web/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/TIScript-Web)](https://github.com/rsvmusabb/TIScript-Web/network/members)
+<p align="center">
+  <img src="https://img.shields.io/badge/Astro-7-FF5D01" alt="Astro 7">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/TIScript-Web" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/TIScript-Web" alt="Repo size">
+</p>
+
+<p align="center"><i>Portal dokumentasi TIScriptBE · Panduan Neural WA Bot · Gemini dan ElevenLabs · Astro dan Starlight</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=astro,js,ts,md,github" alt="Tech"></p>
 
 Portal dokumentasi script automasi dan bot. Dibangun dengan Astro dan Starlight, isinya panduan yang ditulis rapi supaya script bisa dipasang dan dijalankan tanpa menebak.
 
